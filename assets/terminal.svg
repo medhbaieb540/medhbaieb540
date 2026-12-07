@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Terminal: full-stack developer; React, Node, NestJS, Spring Boot, PostgreSQL, Prisma, Redis, Docker; learning networks and DevOps">
+  <defs>
+    <style>
+      .m { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; font-size: 15px; }
+      .p { fill: #34d399; } .c { fill: #e2e8f0; } .o { fill: #94a3b8; } .a { fill: #22d3ee; } .v { fill: #c084fc; }
+    </style>
+    <!-- one clip per line: its width grows to "type" the line; the whole cycle repeats every 14 s -->
+    <clipPath id="l1"><rect x="0" y="60"  height="24" width="0"><animate attributeName="width" values="0;0;150;150;0" keyTimes="0;.02;.07;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="0" y="84"  height="24" width="0"><animate attributeName="width" values="0;0;820;820;0" keyTimes="0;.09;.24;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="0" y="114" height="24" width="0"><animate attributeName="width" values="0;0;190;190;0" keyTimes="0;.28;.33;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="0" y="138" height="24" width="0"><animate attributeName="width" values="0;0;820;820;0" keyTimes="0;.35;.50;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="0" y="168" height="24" width="0"><animate attributeName="width" values="0;0;220;220;0" keyTimes="0;.54;.59;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l6"><rect x="0" y="192" height="24" width="0"><animate attributeName="width" values="0;0;820;820;0" keyTimes="0;.61;.76;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="898" height="234" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 13a12 12 0 0 1 12-12h874a12 12 0 0 1 12 12v23H1z" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+  <text x="450" y="24" text-anchor="middle" class="m" font-size="13" fill="#7d8590">mohamed@esprit: ~</text>
+
+  <g class="m">
+    <g clip-path="url(#l1)"><text x="24" y="78"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text></g>
+    <g clip-path="url(#l2)"><text x="24" y="102" class="o"><tspan class="a">→ </tspan>full-stack developer · I build web apps from the UI to the database</text></g>
+
+    <g clip-path="url(#l3)"><text x="24" y="132"><tspan class="p">$ </tspan><tspan class="c">cat stack.txt</tspan></text></g>
+    <g clip-path="url(#l4)"><text x="24" y="156" class="o"><tspan class="a">→ </tspan>React · Node · NestJS · Spring Boot  <tspan class="v">|</tspan>  PostgreSQL · Prisma · Redis · Docker</text></g>
+
+    <g clip-path="url(#l5)"><text x="24" y="186"><tspan class="p">$ </tspan><tspan class="c">./status --now</tspan></text></g>
+    <g clip-path="url(#l6)"><text x="24" y="210" class="o"><tspan class="a">→ </tspan>shipping client apps · learning networks (CCNA) &amp; DevOps</text></g>
+  </g>
+
+  <!-- cursor that waits at the last line -->
+  <rect x="24" y="218" width="9" height="3" fill="#22d3ee">
+    <animate attributeName="opacity" values="0;0;1;0;1;0;1;0" keyTimes="0;.77;.8;.83;.86;.89;.92;1" dur="14s" repeatCount="indefinite"/>
+  </rect>
+</svg>

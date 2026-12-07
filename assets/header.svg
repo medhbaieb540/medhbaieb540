@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Mohamed Hbaieb, Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="0.55" stop-color="#0f1f3d"/>
+      <stop offset="1" stop-color="#14123a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1e2a4a" stroke-width="1"/>
+    </pattern>
+    <style>
+      .t  { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .m  { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+      .link { stroke: #2b3b66; stroke-width: 2; fill: none; }
+      .flow { stroke: #22d3ee; stroke-width: 2; fill: none; stroke-dasharray: 6 14; opacity: .55; animation: dash 1.6s linear infinite; }
+      .flow.v { stroke: #a78bfa; animation-duration: 2.2s; }
+      @keyframes dash { to { stroke-dashoffset: -40; } }
+      .node { fill: #0b1326; stroke-width: 2; }
+      .lbl  { font-size: 11px; fill: #7f8db3; letter-spacing: .5px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)" opacity=".55"/>
+
+  <!-- ===== left: identity ===== -->
+  <g class="t">
+    <text x="60" y="78" class="m" font-size="15" fill="#34d399">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;.2;1" dur="1.2s" fill="freeze"/>
+      ~/profile $ whoami
+    </text>
+    <text x="58" y="138" font-size="54" font-weight="800" fill="url(#name)">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;.35;1" dur="1.6s" fill="freeze"/>
+      Mohamed Hbaieb
+    </text>
+    <text x="60" y="180" font-size="22" font-weight="600" fill="#e2e8f0">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;.5;1" dur="2s" fill="freeze"/>
+      Full-Stack Developer <tspan fill="#22d3ee">·</tspan> web apps from UI to database
+    </text>
+    <text x="60" y="214" class="m" font-size="14" fill="#94a3b8">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;.6;1" dur="2.4s" fill="freeze"/>
+      CS engineering student @ ESPRIT · Tunis · open to a work-study (alternance)
+    </text>
+    <rect x="60" y="236" width="11" height="18" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- ===== right: a request travelling through a full-stack app ===== -->
+  <g>
+    <path class="link" d="M700 228 L800 160 L920 104 L1128 92"/>
+    <path class="link" d="M920 104 L1036 168"/>
+    <path class="link" d="M920 104 L960 246"/>
+    <path class="flow"   d="M700 228 L800 160 L920 104 L1128 92"/>
+    <path class="flow v" d="M920 104 L1036 168"/>
+    <path class="flow v" d="M920 104 L960 246"/>
+
+    <!-- request in, response out -->
+    <circle r="4.5" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" path="M700 228 L800 160 L920 104"/></circle>
+    <circle r="4.5" fill="#34d399"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M920 104 L800 160 L700 228"/></circle>
+    <!-- api to database, cache and storage -->
+    <circle r="4" fill="#c084fc"><animateMotion dur="2s" repeatCount="indefinite" path="M920 104 L1036 168 L920 104"/></circle>
+    <circle r="4" fill="#f472b6"><animateMotion dur="1.6s" begin=".4s" repeatCount="indefinite" path="M920 104 L960 246 L920 104"/></circle>
+    <circle r="4" fill="#818cf8"><animateMotion dur="3.4s" begin=".8s" repeatCount="indefinite" path="M920 104 L1128 92"/></circle>
+    <!-- a request rejected by the proxy (rate limit) -->
+    <circle r="4" fill="#f87171">
+      <animateMotion dur="2.6s" begin="1s" repeatCount="indefinite" path="M700 228 L792 166"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="2.6s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- browser -->
+    <g>
+      <circle cx="700" cy="228" r="26" fill="url(#glow)"><animate attributeName="r" values="20;30;20" dur="3s" repeatCount="indefinite"/></circle>
+      <rect class="node" x="680" y="212" width="40" height="30" rx="4" stroke="#22d3ee"/>
+      <path d="M680 220h40" stroke="#22d3ee" stroke-width="2"/>
+      <circle cx="685" cy="216" r="1.6" fill="#22d3ee"/><circle cx="690" cy="216" r="1.6" fill="#22d3ee"/>
+      <text class="lbl m" x="700" y="266" text-anchor="middle">react client</text>
+    </g>
+    <!-- reverse proxy -->
+    <g>
+      <circle cx="800" cy="160" r="26" fill="url(#glow)"><animate attributeName="r" values="20;30;20" dur="3s" begin=".5s" repeatCount="indefinite"/></circle>
+      <path class="node" d="M800 142l16 9v18l-16 9-16-9v-18z" stroke="#34d399"/>
+      <text class="m" x="800" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#34d399">N</text>
+      <text class="lbl m" x="800" y="196" text-anchor="middle">nginx · https</text>
+    </g>
+    <!-- api -->
+    <g>
+      <circle cx="920" cy="104" r="30" fill="url(#glow)"><animate attributeName="r" values="24;34;24" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
+      <rect class="node" x="896" y="88" width="48" height="32" rx="8" stroke="#818cf8"/>
+      <text class="m" x="920" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#818cf8">{ }</text>
+      <text class="lbl m" x="920" y="80" text-anchor="middle">rest api · node / spring</text>
+    </g>
+    <!-- database -->
+    <g>
+      <circle cx="1036" cy="168" r="28" fill="url(#glow)"><animate attributeName="r" values="22;32;22" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
+      <path class="node" d="M1020 156v24c0 5 32 5 32 0v-24" stroke="#c084fc"/>
+      <ellipse class="node" cx="1036" cy="156" rx="16" ry="5" stroke="#c084fc"/>
+      <path d="M1020 168c0 5 32 5 32 0" stroke="#c084fc" stroke-width="2" fill="none"/>
+      <text class="lbl m" x="1036" y="204" text-anchor="middle">postgres · mysql</text>
+    </g>
+    <!-- cache / queue -->
+    <g>
+      <circle cx="960" cy="246" r="26" fill="url(#glow)"><animate attributeName="r" values="20;30;20" dur="3s" begin="2s" repeatCount="indefinite"/></circle>
+      <path class="node" d="M960 232l16 8-16 8-16-8z" stroke="#f472b6"/>
+      <path d="M944 248l16 8 16-8M944 256l16 8 16-8" stroke="#f472b6" stroke-width="2" fill="none"/>
+      <text class="lbl m" x="960" y="284" text-anchor="middle">redis · jobs</text>
+    </g>
+    <!-- cloud storage -->
+    <g>
+      <circle cx="1128" cy="92" r="30" fill="url(#glow)"><animate attributeName="r" values="24;34;24" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
+      <path class="node" d="M1108 102a12 12 0 0 1 4-23a16 16 0 0 1 30 2a11 11 0 0 1 2 21z" stroke="#818cf8"/>
+      <text class="lbl m" x="1128" y="126" text-anchor="middle">cloud · docker</text>
+    </g>
+  </g>
+</svg>
