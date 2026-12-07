@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Fiori For You: Gift store in production. I maintain the React storefront and the PHP/MySQL back office (products, orders, reviews), plus SEO and caching. Status: LIVE · PRIVATE CODE. Stack: React, PHP, MySQL, JSON-LD, Apache.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a2e"/><stop offset="1" stop-color="#0d1424"/></linearGradient>
+    <radialGradient id="halo" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fb7185" stop-opacity=".16"/><stop offset=".6" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect width="600" height="300" rx="16"/></clipPath>
+    <style>
+      .in { animation: in .7s 0.24s cubic-bezier(.2,.7,.2,1) both; }
+      @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      .bar { animation: bar 1s 0.44s cubic-bezier(.2,.7,.2,1) both; }
+      @keyframes bar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+      @media (prefers-reduced-motion: reduce) { .in, .bar { animation: none; } }
+    </style>
+  </defs>
+  <g class="in">
+    <g clip-path="url(#card)">
+      <rect width="600" height="300" fill="url(#bg)"/>
+      <rect width="600" height="300" fill="url(#halo)"/>
+      <rect class="bar" width="4" height="300" fill="#fb7185"/>
+    </g>
+    <rect x=".75" y=".75" width="598.5" height="298.5" rx="15.5" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+
+    <rect x="28" y="26" width="48" height="48" rx="12" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".5"/>
+    <path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7C10 3 6 4 7.5 7M12 7c2-4 6-3 4.5 0" transform="translate(40 38)" fill="none" stroke="#fb7185" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="92" y="47" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">Fiori For You</text>
+    <text x="92" y="70" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#fb7185" letter-spacing="1.2">E-COMMERCE · FIORIFORYOU.COM</text>
+
+    <g transform="translate(413 30)">
+      <rect width="163" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+      <circle cx="15" cy="13" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="15" cy="13" r="4" fill="none" stroke="#34d399"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="27" y="17.5" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="11" font-weight="700" fill="#34d399" letter-spacing="1">LIVE · PRIVATE CODE</text>
+    </g>
+
+    <text x="28" y="120" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9fb0c8">Gift store in production. I maintain the React</text>
+    <text x="28" y="147" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9fb0c8">storefront and the PHP/MySQL back office (products,</text>
+    <text x="28" y="174" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9fb0c8">orders, reviews), plus SEO and caching.</text>
+
+    <g transform="translate(28 246)"><rect width="61" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".35"/><text x="30.5" y="20" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#e6edf3" fill-opacity=".85">React</text></g>
+    <g transform="translate(97 246)"><rect width="45" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".35"/><text x="22.5" y="20" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#e6edf3" fill-opacity=".85">PHP</text></g>
+    <g transform="translate(150 246)"><rect width="61" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".35"/><text x="30.5" y="20" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#e6edf3" fill-opacity=".85">MySQL</text></g>
+    <g transform="translate(219 246)"><rect width="77" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".35"/><text x="38.5" y="20" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#e6edf3" fill-opacity=".85">JSON-LD</text></g>
+    <g transform="translate(304 246)"><rect width="69" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".35"/><text x="34.5" y="20" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#e6edf3" fill-opacity=".85">Apache</text></g>
+  </g>
+</svg>

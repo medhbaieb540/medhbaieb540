@@ -2,7 +2,7 @@
   <defs>
     <style>
       .m { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; font-size: 15px; }
-      .p { fill: #34d399; } .c { fill: #e2e8f0; } .o { fill: #94a3b8; } .a { fill: #22d3ee; } .v { fill: #c084fc; }
+      .p { fill: #34d399; } .c { fill: #e2e8f0; } .o { fill: #94a3b8; } .a { fill: #22d3ee; } .v { fill: #fbbf24; }
     </style>
     <!-- one clip per line: its width grows to "type" the line; the whole cycle repeats every 14 s -->
     <clipPath id="l1"><rect x="0" y="60"  height="24" width="0"><animate attributeName="width" values="0;0;150;150;0" keyTimes="0;.02;.07;.96;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>

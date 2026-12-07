@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Timeline: 2024 → 2029 Engineering degree at ESPRIT · Tunis (Computer Science, 3rd year); SUMMER 2025 SEO Intern at OwlCom (Law-firm site: #84 → #1 on Google); SUMMER 2026 Full-Stack Intern at Preventis (Stock module · React + Spring Boot); NOW Client platforms at Savanda · Inaba · Fiori (Building and maintaining in prod)">
+  <defs>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".35" stop-color="#34d399"/><stop offset=".7" stop-color="#fbbf24"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <style>
+      .draw { stroke-dasharray: 900; stroke-dashoffset: 900; animation: d 1.6s .1s cubic-bezier(.2,.7,.2,1) forwards; }
+      @keyframes d { to { stroke-dashoffset: 0; } }
+      .node { opacity: 0; animation: n .6s ease-out forwards; }
+      @keyframes n { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { .draw, .node { animation: none; opacity: 1; stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect x=".75" y=".75" width="1198.5" height="248.5" rx="16" fill="#0d1424" stroke="#1f2a44" stroke-width="1.5"/>
+  <line x1="150" y1="96" x2="1050" y2="96" stroke="#1f2a44" stroke-width="3" stroke-linecap="round"/>
+  <line class="draw" x1="150" y1="96" x2="1050" y2="96" stroke="url(#ln)" stroke-width="3" stroke-linecap="round"/>
+  <circle r="3.5" fill="#fff" opacity=".9"><animateMotion dur="3.2s" begin="1.8s" repeatCount="indefinite" path="M150 96 H1050"/></circle>
+  
+  <g class="node" style="animation-delay:0.35s">
+    <text x="150" y="66" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#38bdf8" letter-spacing="2">2024 → 2029</text>
+    
+    <circle cx="150" cy="96" r="13" fill="#0d1424" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="150" cy="96" r="5" fill="#38bdf8"/>
+    <text x="150" y="146" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Engineering degree</text>
+    <text x="150" y="170" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#38bdf8">ESPRIT · Tunis</text>
+    <text x="150" y="194" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9fb0c8">Computer Science, 3rd year</text>
+  </g>
+  <g class="node" style="animation-delay:0.65s">
+    <text x="450" y="66" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#34d399" letter-spacing="2">SUMMER 2025</text>
+    
+    <circle cx="450" cy="96" r="13" fill="#0d1424" stroke="#34d399" stroke-width="2"/>
+    <circle cx="450" cy="96" r="5" fill="#34d399"/>
+    <text x="450" y="146" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">SEO Intern</text>
+    <text x="450" y="170" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#34d399">OwlCom</text>
+    <text x="450" y="194" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9fb0c8">Law-firm site: #84 → #1 on Google</text>
+  </g>
+  <g class="node" style="animation-delay:0.95s">
+    <text x="750" y="66" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#fbbf24" letter-spacing="2">SUMMER 2026</text>
+    
+    <circle cx="750" cy="96" r="13" fill="#0d1424" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="750" cy="96" r="5" fill="#fbbf24"/>
+    <text x="750" y="146" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Full-Stack Intern</text>
+    <text x="750" y="170" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#fbbf24">Preventis</text>
+    <text x="750" y="194" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9fb0c8">Stock module · React + Spring Boot</text>
+  </g>
+  <g class="node" style="animation-delay:1.25s">
+    <text x="1050" y="66" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#22d3ee" letter-spacing="2">NOW</text>
+    <circle cx="1050" cy="96" r="9" fill="none" stroke="#22d3ee"><animate attributeName="r" values="9;22" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="96" r="13" fill="#0d1424" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="1050" cy="96" r="5" fill="#22d3ee"/>
+    <text x="1050" y="146" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Client platforms</text>
+    <text x="1050" y="170" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#22d3ee">Savanda · Inaba · Fiori</text>
+    <text x="1050" y="194" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9fb0c8">Building and maintaining in prod</text>
+  </g>
+</svg>
